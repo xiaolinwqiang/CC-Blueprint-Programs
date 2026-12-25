@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 148 48" width="296" height="96">
+  <title>问题反馈</title>
+  <g shape-rendering="crispEdges">
+    <path fill="#191f23" d="M5 1h138v3h3v40h-3v3H5v-3H2V4h3z"/>
+    <path fill="#272936" d="M6 4h136v2h2v36h-2v2H6v-2H4V6h2z"/>
+    <path fill="#45474d" d="M6 4h136v2h2v32h-2v2H6v-2H4V6h2z"/>
+    <path fill="#747884" d="M6 4h136v2H6v32H4V6h2z"/>
+    <path transform="translate(16 12) scale(1.25)" fill="#fff3d5" fill-rule="evenodd" d="M2 1h12v2h2v9h-2v1H7l-4 3v-3H2v-1H0V3h2zm5 2v5h2V3zm0 6v2h2V9z"/>
+  </g>
+  <text x="89" y="28" text-anchor="middle" font-family="Arial, Microsoft YaHei, PingFang SC, sans-serif" font-weight="bold" font-size="17" fill="#fff9e9">问题反馈</text>
+</svg>

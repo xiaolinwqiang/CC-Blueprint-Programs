@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 148 48" width="296" height="96">
+  <title>使用指南</title>
+  <g shape-rendering="crispEdges">
+    <path fill="#191f23" d="M5 1h138v3h3v40h-3v3H5v-3H2V4h3z"/>
+    <path fill="#5d301c" d="M6 4h136v2h2v36h-2v2H6v-2H4V6h2z"/>
+    <path fill="#884b2c" d="M6 4h136v2h2v32h-2v2H6v-2H4V6h2z"/>
+    <path fill="#bc7849" d="M6 4h136v2H6v32H4V6h2z"/>
+    <path transform="translate(16 12) scale(1.25)" fill="#fff3d5" fill-rule="evenodd" d="M0 2h6v1h4V2h6v12h-6v1H6v-1H0zm2 2v8h4V5H5V4zm12 0h-3v1h-1v7h4z"/>
+  </g>
+  <text x="89" y="28" text-anchor="middle" font-family="Arial, Microsoft YaHei, PingFang SC, sans-serif" font-weight="bold" font-size="17" fill="#fff9e9">使用指南</text>
+</svg>

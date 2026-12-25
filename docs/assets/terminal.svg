@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 50" width="300" height="250" shape-rendering="crispEdges">
+  <title>CC Blueprint Programs</title>
+  <!-- Computer case -->
+  <path fill="#182123" d="M4 5h3V3h34v2h3v3h3v27h-3v2h-3v3h-4v4H3v-5h2v-2H2V7h2z"/>
+  <path fill="#887567" d="M37 5h3v2h3v2h2v24h-3v2h-5z"/>
+  <path fill="#bca589" d="M38 7h3v2h2v20h-5z"/>
+  <path fill="#514c46" d="M40 11h3v2h-3zm0 4h3v2h-3zm0 4h3v2h-3z"/>
+  <path fill="#a08c75" d="M6 5h30v2h2v27h-2v2H6v-2H4V7h2z"/>
+  <path fill="#ebd2a9" d="M6 5h29v2h1v25h-2v2H6V7H4v2h2z"/>
+  <path fill="#fff4d3" d="M6 5h29v2H6v25H4V7h2z"/>
+  <path fill="#564b42" d="M7 37h26v3H7z"/>
+  <path fill="#d5b793" d="M5 40h29v2H5z"/>
+  <path fill="#fff1cd" d="M5 40h18v1H5z"/>
+  <!-- Recessed terminal -->
+  <path fill="#fff4d3" d="M8 10h26v16h-2v2H10v-2H8z"/>
+  <path fill="#967f66" d="M8 8h26v16h-2v2H10v-2H8z"/>
+  <path fill="#152326" d="M9 9h24v15h-2v2H11v-2H9z"/>
+  <path fill="#244342" d="M11 12h20v10h-2v2H13v-2h-2z"/>
+  <path fill="#37605b" d="M11 12h8v1h-7v4h-1z"/>
+  <path fill="#b4f3a5" d="M14 14h3v2h2v1h2v2h-2v1h-2v2h-3v-2h2v-1h2v-2h-2v-1h-2zm8 6h6v2h-6z"/>
+  <path fill="#574a40" d="M8 29h13v3H8zm15 0h4v3h-4z"/>
+  <path fill="#1e2b2d" d="M9 29h11v1H9z"/>
+  <path fill="#ffad37" d="M24 29h2v2h-2z"/>
+  <!-- Rolled blueprint with a dimensioned block -->
+  <path fill="#182123" d="M31 22h3v-2h7v2h13v2h3v2h1v18h-2v2h-3v2H33v-2h-3V24h1z"/>
+  <path fill="#216093" d="M34 22h5v2h14v2h3v16h-2v2h-2v2H34v-2h-2V24h2z"/>
+  <path fill="#3f8dbb" d="M34 22h5v2h14v2H36v17h-2z"/>
+  <path fill="#114264" d="M37 42h17v2h-2v2H34v-2h3z"/>
+  <path fill="#bcebf0" d="M34 22h5v2h-5v18h-2V24h2zm3 3h16v1H37zm0 17h16v1H37z"/>
+  <path fill="#78b7cf" d="M37 27h1v2h-1zm0 4h1v2h-1zm0 4h1v2h-1zm0 4h1v2h-1zm16-12h1v2h-1zm0 4h1v2h-1zm0 4h1v2h-1zm0 4h1v2h-1z"/>
+  <path fill="#f6f1d5" fill-rule="evenodd" d="M40 30h2v-1h2v-1h3v1h2v1h2v8h-2v1h-2v1h-3v-1h-2v-1h-2zm2 1h2v1h3v-1h2v-1h-2v-1h-3v1h-2zm-1 1v5h2v1h2v-5h-2v-1zm9 0h-2v1h-2v5h2v-1h2z"/>
+</svg>
