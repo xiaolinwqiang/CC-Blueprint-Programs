@@ -1,4 +1,16 @@
-# 构建与复现
+# CC 程序蓝图 · 开发与贡献指南
+
+[返回项目首页](README.md) · [English](CONTRIBUTING.en.md) · [使用指南](docs/usage.zh-CN.md) · [构建与测试记录](https://github.com/xiaolinwqiang/CC-Blueprint-Programs/actions/workflows/build.yml)
+
+## 兼容性与边界
+
+[安装说明](README.md#安装)列出了实测组合，加载器的版本约束见 [neoforge.mods.toml](src/main/resources/META-INF/neoforge.mods.toml)。Create 和 Sable Photomancy 的适配器按安装情况加载。
+
+- 支持普通电脑和高级电脑的本机可写盘，按蓝图中的位置匹配。目标存档分配新编号，模组不会改写 Lua 程序。见 [Lua 程序编写建议](docs/usage.zh-CN.md#lua-程序编写建议)。
+- Create 直接放置不支持旋转。原生蓝图加农炮支持旋转和镜像。Photomancy 按子结构和局部位置匹配。
+- 选区、文件和容量限制见[限制与排查](docs/usage.zh-CN.md#限制与排查)。文件验证、写入与失败处理见[实现说明](docs/implementation.zh-CN.md)。
+
+## 从源码构建
 
 使用 JDK 21 和仓库中的 Gradle Wrapper。首次构建需要网络。请从新克隆的源码目录执行以下命令，Windows 下将 `./gradlew` 换成 `.\gradlew.bat`。
 
@@ -26,6 +38,6 @@ python scripts/fetch_mods.py
 
 ## 反馈与贡献
 
-请提供 Minecraft、NeoForge、CC:Tweaked、蓝图模组和本模组的版本，注明静态直放、蓝图大炮或 Photomancy，并写清复现步骤、实际反馈和期望结果。尽量用两台测试电脑和无隐私的示例文本复现。不要上传真实存档、密钥、服务器地址或整块私人磁盘。
+请提供 Minecraft、NeoForge、CC:Tweaked、蓝图模组和本模组的版本，注明静态直放、蓝图加农炮或 Photomancy，并写清复现步骤、实际反馈和期望结果。尽量用两台测试电脑和无隐私的示例文本复现。不要上传真实存档、密钥、服务器地址或整块私人磁盘。
 
 新增反馈请同步更新 `zh_cn.json` 和 `en_us.json`，使用编号占位符。修改映射、磁盘或启动行为时，请加入针对失败路径的测试。提交前运行构建和 GameTest。

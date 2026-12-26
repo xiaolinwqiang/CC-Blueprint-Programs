@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 148 48" width="296" height="96">
-  <title>示例蓝图</title>
+  <title>试放示例</title>
   <g shape-rendering="crispEdges">
     <path fill="#191f23" d="M5 1h138v3h3v40h-3v3H5v-3H2V4h3z"/>
     <path fill="#133854" d="M6 4h136v2h2v36h-2v2H6v-2H4V6h2z"/>
@@ -7,5 +7,5 @@
     <path fill="#5d96ba" d="M6 4h136v2H6v32H4V6h2z"/>
     <path transform="translate(16 12) scale(1.25)" fill="#fff3d5" fill-rule="evenodd" d="M1 1h4v2h10v12H1zm2 2v10h1V3zm3 2v8h7V5zm1 1h5v5H7zm1 1v3h3V7z"/>
   </g>
-  <text x="89" y="28" text-anchor="middle" font-family="Arial, Microsoft YaHei, PingFang SC, sans-serif" font-weight="bold" font-size="17" fill="#fff9e9">示例蓝图</text>
+  <text x="89" y="28" text-anchor="middle" font-family="Arial, Microsoft YaHei, PingFang SC, sans-serif" font-weight="bold" font-size="17" fill="#fff9e9">试放示例</text>
 </svg>

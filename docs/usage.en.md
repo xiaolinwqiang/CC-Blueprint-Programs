@@ -55,6 +55,16 @@ Both computers are named `Motor`. Each runs the [sample script](../examples/star
 
 `restore` requests startup after the batch has been verified, only for computers that were on at export. Memory, coroutines and unsaved work are lost. Check device bindings and isolate outputs before startup.
 
+### Compare power states
+
+If you used the [relative coordinates on the project page](../README.en.md#try-the-two-computer-example), stay in the same spot, facing north. For a trusted sample, check that the area ahead and to the left is clear, then place a second copy.
+
+```mcfunction
+/ccbp place lab ~-8 ~ ~-8 restore
+```
+
+Only the left computer in this copy receives a startup request. The right one stays off. Turn it on manually to see `PUMP`.
+
 ## Printing with the Create Schematicannon
 
 1. Keep the approved file in the destination world’s `cc_blueprints/`. Put the same Create file in the client’s `schematics/`, then use the Schematic Table and position the schematic. Rotation and mirroring are supported.
@@ -99,15 +109,4 @@ There is no GUI, claim integration or transactional crash recovery. Tests cover 
 - Ask the player to confirm wireless pairing and provide a way to unpair. Check wired networks and wireless channels after copying.
 - Wait for required nodes to register after startup. Stop outputs on timeout or conflicting controllers. The mod does not rewrite programs or schedule boot order.
 
-## Building and testing
-
-Use JDK 21, Python 3.9+ and the included Gradle Wrapper. On Windows, replace `./gradlew` with `.\gradlew.bat`.
-
-```sh
-python scripts/fetch_mods.py
-./gradlew build
-./gradlew runGameTestServer -PgameTest
-./gradlew runClient -Pclient
-```
-
-The script verifies the pinned dependencies and writes them to `libs/`. To use an existing dependency folder, set `CCBP_MODS`. The JAR is in `build/libs/`. Keep personal worlds out of the test server directory. See [contribution notes](../CONTRIBUTING.md) for the test coverage and instructions for building the example.
+See the [developer and contributor guide](../CONTRIBUTING.en.md) for compatibility, build instructions and tests.
